@@ -1,4 +1,0 @@
-[Build]
-ImageTag=localhost/pob-headless:latest
-SetWorkingDirectory=%h/dotfiles/config/pob
-File=Containerfile
