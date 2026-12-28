@@ -4,7 +4,7 @@
 #
 # The art belongs to Grinding Gear Games: it is read from your own install and
 # written to ~/.local/share/pob/ui-art (mounted into the container), never into
-# the dotfiles repo. Re-run after a game patch. The page works without it.
+# this repo. Re-run after a game patch. The page works without it.
 #
 # Usage: extract_ui_art.sh [path to the "Path of Exile 2" Steam folder]
 set -euo pipefail
