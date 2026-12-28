@@ -1,0 +1,5 @@
+[Build]
+ImageTag=localhost/pob-headless:latest
+# App source and Containerfile live in their own repo.
+SetWorkingDirectory=%h/projects/personal/pob-web
+File=Containerfile
